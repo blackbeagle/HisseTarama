@@ -26,6 +26,7 @@ final class AppStockState {
             name: "Takip Listem",
             stocks: [
                 Stock(symbol: "SISE", name: "Şişecam"),
+                Stock(symbol: "FROTO", name: "Ford Otomotiv"),
                 Stock(symbol: "PGSUS", name: "Pegasus"),
                 Stock(symbol: "THYAO", name: "Türk Hava Yolları"),
                 Stock(symbol: "SAHOL", name: "Sabancı Holding"),
@@ -36,6 +37,25 @@ final class AppStockState {
                 Stock(symbol: "AKBNK", name: "Akbank"),
                 Stock(symbol: "YKBNK", name: "Yapı Kredi"),
                 Stock(symbol: "GARAN", name: "Garanti BBVA"),
+                Stock(symbol: "ASELS", name: "ASELS"),
+                Stock(symbol: "TUPRAS", name: "TUPRAS"),
+                Stock(symbol: "BIMAS", name: "BIMAS"),
+                Stock(symbol: "EREGL", name: "EREGL"),
+                Stock(symbol: "AEFES", name: "AEFES"),
+                Stock(symbol: "BIMAS", name: "BIMAS"),
+                Stock(symbol: "EKGYO", name: "EKGYO"),
+                Stock(symbol: "GUBRF", name: "GUBRF"),
+                Stock(symbol: "KRDMD", name: "KRDMD"),
+                Stock(symbol: "MGROS", name: "MGROS"),
+                Stock(symbol: "PETKM", name: "PETKM"),
+                Stock(symbol: "SASA", name: "SASA"),
+                Stock(symbol: "ASTOR", name: "ASTOR"),
+                Stock(symbol: "TAVHL", name: "TAVHL"),
+                Stock(symbol: "TRMET", name: "TRMET"),
+                Stock(symbol: "TRALT", name: "TRALT"),
+                Stock(symbol: "ENKAI", name: "ENKAI"),
+                Stock(symbol: "TOASO", name: "TOASO"),
+                
                 Stock(symbol: "YATAS", name: "YATAS"),
                 Stock(symbol: "CCOLA", name: "CCOLA")
             ]
